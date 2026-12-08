@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>教材を探す | JOCV Education Hub</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Noto Sans JP", "Yu Gothic", sans-serif;
+  color: #18324d;
+  background: #f7f9fc;
+}
+header {
+  background: #102d50;
+  color: white;
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.brand { font-size: 22px; font-weight: bold; }
+.brand span { color: #f2c66d; }
+header a { color: white; text-decoration: none; }
+nav a { margin-left: 20px; font-size: 14px; }
+.hero {
+  background: linear-gradient(120deg, #102d50, #25639a);
+  color: white;
+  text-align: center;
+  padding: 55px 20px;
+}
+.hero h1 { font-size: 36px; margin: 0 0 12px; }
+.hero p { line-height: 1.8; }
+main { max-width: 1100px; margin: auto; padding: 45px 20px; }
+.search-box {
+  background: white;
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 4px 18px #102d5010;
+}
+.search-box h2 { margin-top: 0; }
+.filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 15px;
+}
+label { display: block; font-size: 14px; font-weight: bold; margin-bottom: 7px; }
+input, select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 15px;
+  background: white;
+}
+button {
+  border: 0;
+  border-radius: 6px;
+  padding: 12px 22px;
+  background: #e7bd62;
+  color: #102d50;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 18px;
+}
+.section-title { margin-top: 45px; }
+.empty {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 45px 20px;
+  text-align: center;
+  color: #64748b;
+  line-height: 1.9;
+}
+footer {
+  background: #102d50;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  font-size: 13px;
+}
+@media(max-width:600px) {
+  header { justify-content: center; }
+  nav { text-align: center; }
+  nav a { margin: 0 8px; }
+  .hero h1 { font-size: 28px; }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><a href="index.html">JOCV <span>Education Hub</span></a></div>
+  <nav>
+    <a href="index.html">ホーム</a>
+    <a href="materials.html">教材を探す</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>教材を探す</h1>
+  <p>世界の教育現場で生まれた教材を見つけよう。</p>
+</div>
+
+<main>
+  <div class="search-box">
+    <h2>教材を検索する</h2>
+    <div class="filters">
+      <div>
+        <label for="keyword">キーワード</label>
+        <input id="keyword" type="search" placeholder="教材名・キーワード">
+      </div>
+      <div>
+        <label for="subject">教科</label>
+        <select id="subject">
+          <option value="">すべての教科</option>
+          <option>算数・数学</option>
+          <option>英語</option>
+          <option>理科</option>
+          <option>社会</option>
+          <option>その他</option>
+        </select>
+      </div>
+      <div>
+        <label for="grade">対象学年</label>
+        <select id="grade">
+          <option value="">すべての学年</option>
+          <option>小学校低学年</option>
+          <option>小学校中学年</option>
+          <option>小学校高学年</option>
+          <option>中学生</option>
+          <option>高校生</option>
+          <option>その他</option>
+        </select>
+      </div>
+      <div>
+        <label for="country">対象国・地域</label>
+        <input id="country" type="search" placeholder="例：パプアニューギニア">
+      </div>
+    </div>
+    <button type="button" onclick="clearFilters()">条件をリセット</button>
+  </div>
+
+  <h2 class="section-title">公開中の教材</h2>
+  <div class="empty">
+    <h3>教材を準備しています</h3>
+    <p>
+      現在、教材を登録する準備を進めています。<br>
+      近日中に、世界各地の教育現場で作成された教材を公開する予定です。
+    </p>
+  </div>
+</main>
+
+<footer>
+  JOCV Education Hub<br>
+  世界の教育現場を、教材でつなぐ。
+</footer>
+
+<script>
+function clearFilters() {
+  document.getElementById("keyword").value = "";
+  document.getElementById("subject").value = "";
+  document.getElementById("grade").value = "";
+  document.getElementById("country").value = "";
+}
+</script>
+</body>
+</html>
