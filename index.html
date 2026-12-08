@@ -1,1 +1,163 @@
 
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JOCV Education Hub</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Noto Sans JP", "Yu Gothic", sans-serif;
+      color: #18324d;
+      background: #f7f9fc;
+    }
+    header {
+      background: #102d50;
+      color: white;
+      padding: 18px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .brand { font-size: 22px; font-weight: bold; }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 14px;
+    }
+    .hero {
+      background: linear-gradient(135deg, #102d50, #25639a);
+      color: white;
+      text-align: center;
+      padding: 90px 20px;
+    }
+    .hero h1 { font-size: clamp(30px, 5vw, 48px); margin: 0 0 20px; }
+    .hero p { font-size: 18px; line-height: 1.9; }
+    .gold { color: #f2c66d; }
+    .button {
+      display: inline-block;
+      margin-top: 22px;
+      padding: 14px 30px;
+      background: #e7bd62;
+      color: #102d50;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+    section { padding: 55px 7%; text-align: center; }
+    section h2 { font-size: 28px; margin-bottom: 12px; }
+    .intro { color: #64748b; line-height: 1.9; }
+    .categories {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 18px;
+      margin-top: 30px;
+    }
+    .category {
+      background: white;
+      padding: 28px 15px;
+      border-radius: 12px;
+      border: 1px solid #e2e8f0;
+      box-shadow: 0 4px 14px #102d5010;
+    }
+    .category h3 { color: #205b91; }
+    .category p { color: #64748b; font-size: 14px; }
+    .message {
+      background: #edf3f9;
+      line-height: 2;
+    }
+    footer {
+      background: #102d50;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      font-size: 13px;
+    }
+    @media(max-width:600px) {
+      header { justify-content: center; }
+      nav { text-align: center; }
+      nav a { margin: 0 7px; }
+      .hero { padding: 65px 18px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">JOCV <span class="gold">Education Hub</span></div>
+    <nav>
+      <a href="#about">このサイトについて</a>
+      <a href="#materials">教材を探す</a>
+      <a href="#submit">教材を投稿する</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <h1>世界の教育現場を、<br><span class="gold">教材でつなぐ。</span></h1>
+      <p>
+        あなたの教材が、世界のどこかの子どもたちの<br>
+        学びにつながる。
+      </p>
+      <a class="button" href="#materials">教材を探す</a>
+    </div>
+
+    <section id="about">
+      <h2>JOCV Education Hubとは</h2>
+      <p class="intro">
+        世界各地で活動する教育関係者が作成した教材を共有し、<br>
+        互いの実践から学び合うためのプラットフォームです。
+      </p>
+    </section>
+
+    <section id="materials">
+      <h2>教材を探す</h2>
+      <p class="intro">教科から教材を探すことができます。</p>
+      <div class="categories">
+        <div class="category">
+          <h3>算数・数学</h3>
+          <p>計算・図形・文章問題など</p>
+        </div>
+        <div class="category">
+          <h3>英語</h3>
+          <p>単語・会話・文法など</p>
+        </div>
+        <div class="category">
+          <h3>理科</h3>
+          <p>実験・観察・学習プリントなど</p>
+        </div>
+        <div class="category">
+          <h3>社会・その他</h3>
+          <p>社会科や多様な学習教材</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="message">
+      <h2>教材を共有しませんか？</h2>
+      <p class="intro">
+        あなたが現地で作った教材や授業のアイデアを、<br>
+        世界の教育現場に届けてみませんか。
+      </p>
+      <a class="button" href="#submit">教材を投稿する</a>
+    </section>
+
+    <section id="submit">
+      <h2>教材投稿について</h2>
+      <p class="intro">
+        投稿方法については、準備が整い次第ご案内します。
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    JOCV Education Hub<br>
+    世界の教育現場を、教材でつなぐ。
+  </footer>
+</body>
+</html>
+
